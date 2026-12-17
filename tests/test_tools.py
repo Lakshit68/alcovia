@@ -8,7 +8,6 @@ from fastapi.testclient import TestClient
 from app.data_store import DEFAULT_DATA_DIR
 from app.main import create_app
 
-
 class AlcoviaToolLayerTests(unittest.TestCase):
     def setUp(self) -> None:
         self.tmpdir = tempfile.TemporaryDirectory()
@@ -379,6 +378,9 @@ class AlcoviaToolLayerTests(unittest.TestCase):
         self.assertTrue(r_out_wb["ok"])
 
         # Outside operating hours (02:00 IST)
+
+
+        
         r_hours = self.call_tool(
             "reschedule_session",
             "ST001",
