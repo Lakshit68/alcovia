@@ -2,4 +2,4 @@ __pycache__/
 *.pyc
 .pytest_cache/
 actions_log.jsonl
-.DS_Store
+
